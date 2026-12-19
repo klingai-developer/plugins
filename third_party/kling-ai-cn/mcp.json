@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kling-ai-cn": {
+      "type": "http",
+      "url": "https://klingai.com/mcp/plugin"
+    }
+  }
+}
